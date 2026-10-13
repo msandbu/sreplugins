@@ -1,0 +1,8 @@
+{
+  "name": "azure-incident-triage",
+  "description": "Reactive troubleshooting skills for Azure SRE Agent. Instruction-based, read-only triage runbooks that use built-in Azure tools (RunAzCliReadCommands, execute_kusto_query) to investigate AKS, App Service, Azure SQL Database, and network connectivity incidents.",
+  "license": "MIT",
+  "skills": [
+    "skills/"
+  ]
+}

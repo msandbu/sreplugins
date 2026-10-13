@@ -1,0 +1,8 @@
+{
+  "name": "azure-reliability-checks",
+  "description": "Reliability check skills for Azure SRE Agent. Instruction-based skills that use built-in Azure tools (RunAzCliReadCommands, execute_kusto_query) to correlate incidents with recent changes, assess backup and disaster recovery readiness, and find expiring certificates and secrets.",
+  "license": "MIT",
+  "skills": [
+    "skills/"
+  ]
+}

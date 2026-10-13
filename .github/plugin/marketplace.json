@@ -1,0 +1,22 @@
+{
+  "name": "sreplugins",
+  "owner": {
+    "name": "msandbu"
+  },
+  "metadata": {
+    "description": "Azure SRE Agent plugins for incident triage and reliability checks",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "azure-incident-triage",
+      "description": "Reactive troubleshooting skills for Azure SRE Agent. Structured, read-only triage runbooks for AKS, App Service, Azure SQL Database, and network connectivity incidents using built-in Azure tools.",
+      "source": "./plugins/azure-incident-triage"
+    },
+    {
+      "name": "azure-reliability-checks",
+      "description": "Reliability check skills for Azure SRE Agent. Correlates incidents with recent changes, assesses backup and disaster recovery readiness, and finds expiring certificates and secrets using built-in Azure tools.",
+      "source": "./plugins/azure-reliability-checks"
+    }
+  ]
+}
