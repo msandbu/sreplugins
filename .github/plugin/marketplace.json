@@ -17,6 +17,11 @@
       "name": "azure-reliability-checks",
       "description": "Reliability check skills for Azure SRE Agent. Correlates incidents with recent changes, assesses backup and disaster recovery readiness, and finds expiring certificates and secrets using built-in Azure tools.",
       "source": "./plugins/azure-reliability-checks"
+    },
+    {
+      "name": "windows-server-triage",
+      "description": "Windows Server troubleshooting skills for Azure SRE Agent. A read-only triage runbook for reboots, resource pressure, failing services, IIS, Active Directory, and Windows Update on Azure VMs and Arc-enabled servers using built-in Azure tools.",
+      "source": "./plugins/windows-server-triage"
     }
   ]
 }

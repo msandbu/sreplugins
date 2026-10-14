@@ -1,0 +1,8 @@
+{
+  "name": "windows-server-triage",
+  "description": "Windows Server troubleshooting skills for Azure SRE Agent. Instruction-based, read-only triage runbooks that use built-in Azure tools (RunAzCliReadCommands, execute_kusto_query) to investigate Windows Server incidents on Azure VMs and Azure Arc-enabled servers: reboots, resource pressure, failing services, IIS, Active Directory, and Windows Update.",
+  "license": "MIT",
+  "skills": [
+    "skills/"
+  ]
+}
