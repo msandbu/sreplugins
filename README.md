@@ -8,6 +8,7 @@ A plugin marketplace for [Azure SRE Agent](https://learn.microsoft.com/en-us/azu
 |--------|--------|
 | [azure-incident-triage](plugins/azure-incident-triage) | `aks_troubleshooting`, `app_service_troubleshooting`, `azure_sql_performance_triage`, `network_connectivity_triage` |
 | [azure-reliability-checks](plugins/azure-reliability-checks) | `change_correlation`, `backup_dr_readiness`, `certificate_secret_expiry` |
+| [windows-server-triage](plugins/windows-server-triage) | `windows_server_troubleshooting` |
 
 ## Add this marketplace to an agent
 
